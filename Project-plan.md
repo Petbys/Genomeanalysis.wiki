@@ -6,8 +6,9 @@
 ## Which analysis/softwares
 | Analysis      | Data | Software   |
 | :---        |    :----:   |          ---: |
-| Genome assembly      | Illumina and PacBio| Canu  |
-| Assembly evaluation     |  | Can  |
+| Preprossing     | FASTQ | Trimmomatic  |
+| Genome assembly      | Illumina and PacBio| Spades  |
+| Assembly evaluation     | Assembly | Quast  |
 | RNA-seq  | Illumina        | Rockhopper      |
 | RNA-seq  | Illumina        | Rockhopper      |
 ## time frame
