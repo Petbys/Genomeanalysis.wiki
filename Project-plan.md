@@ -13,23 +13,34 @@
 
  Illumina, PacBio and Nanopore genome sequence data,
 ## Method - Analysis/softwares
-| 1. Genome assembly| Analysis      | Data | Software   |
+| 1. Preprocessing| Analysis      | Data | Software   |
 |:----:| :---        |    :----:   |          ---: |
 |1| Quality check     | FASTQ | FastQC  |
 |2| Preprossing     | FASTQ | Trimmomatic  |
 |3| Quality check     | FASTQ | FastQC  |
-|4| Genome assembly PacBio and Nanopore      | FASTA | Canu  |
-|5| Genome assembly Illumina      |  FASTQ| Spades  |
-|6| Combine and align assemblies      |  BAM| BWA,Pilon  |
-|7| Assembly evaluation     | Assembly | Quast  |
-|8| Annotation    | Assembly | Prokka  |
 
-|2. Synteny| Analysis      | Data | Software   |
+| 2. Genome assembly| Analysis      | Data | Software   |
+|:----:| :---        |    :----:   |          ---: |
+|1| Genome assembly PacBio and Nanopore      | FASTA | Canu  |
+|2| Genome assembly Illumina      |  FASTQ| Spades  |
+|3| Combine and align assemblies      |  BAM| BWA,Pilon  |
+
+| 3. Evaluation| Analysis      | Data | Software   |
+|:----:| :---        |    :----:   |          ---: |
+|1| Assembly evaluation     | Assembly | Quast  |
+|2| Visualization    | Assembly | MUMmerplot  |
+
+
+| 4. Annotation| Analysis      | Data | Software   |
+|:----:| :---        |    :----:   |          ---: |
+|1| Annotation    | Assembly | Prokka  |
+
+|5. Synteny| Analysis      | Data | Software   |
 |:----:| :---        |    :----:   |          ---: |
 |1| Alignment   | FASTA | Blastn  |
 |2| Visualization    | Blast file |Aretmic Act  |
 
-|2. Expression profiling| Analysis      | Data | Software   |
+|6. Expression profiling| Analysis      | Data | Software   |
 |:----:| :---        |    :----:   |          ---: |
 |1| RNA-seq mapping   | FASTQ,FASTA| Samtools,BWA  |
 |2| Read counting    | Blast file |HTseq  |
