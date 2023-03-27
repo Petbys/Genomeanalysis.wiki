@@ -13,7 +13,7 @@
 
  Illumina, PacBio and Nanopore genome sequence data,
 ## Method - Analysis/softwares
-|Genome assembly| Analysis      | Data | Software   |
+| 1. Genome assembly| Analysis      | Data | Software   |
 |:----:| :---        |    :----:   |          ---: |
 |1| Quality check     | FASTQ | FastQC  |
 |2| Preprossing     | FASTQ | Trimmomatic  |
@@ -23,6 +23,19 @@
 |6| Combine and align assemblies      |  BAM| BWA,Pilon  |
 |7| Assembly evaluation     | Assembly | Quast  |
 |8| Annotation    | Assembly | Prokka  |
+
+|2. Synteny| Analysis      | Data | Software   |
+|:----:| :---        |    :----:   |          ---: |
+|1| Alignment   | FASTA | Blastn  |
+|2| Visualization    | Blast file |Aretmic Act  |
+
+|2. Expression profiling| Analysis      | Data | Software   |
+|:----:| :---        |    :----:   |          ---: |
+|1| RNA-seq mapping   | FASTQ,FASTA| Samtools,BWA  |
+|2| Read counting    | Blast file |HTseq  |
+|2| Differential expression    | ... |DeSeq2  |
+
+
 ## time frame
 - attention to checkpoints
 - plan for long running times
