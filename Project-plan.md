@@ -54,6 +54,6 @@ seminar
 project planning
 execution
 ## Data management plan
-Keep track of what you have and where to find it
-sort into raw data and trimmed files
+The folder structure showcases how the filed are stored.
+Raw data are kept in their original directory and outputs from analyses are kept in their analyses corresponding directories.
 
