@@ -48,8 +48,9 @@
 
 
 ## time frame
+
 |Task|  Date| Planned time for analyses   |
-|:----:| :---        |    :----:   |          ---: |
+|:---|     :----:   |          ---: |
 |Project planing|   Week 13 | ...|
 |Preprocessing| Week 14    |50 min per file  |
 |Genome assembly    | Week 15 |Spades 2h, Canu 2h |
