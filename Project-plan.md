@@ -55,10 +55,11 @@
 |Preprocessing| Week 14    |50 min per file  |
 |Genome assembly    | Week 15 |Spades 2h, Canu 2h |
 |Evaluation   | Week 15 |Quast 15 min, MUMmerplot 5 min |
-|Annotation   | Week 15 |Prokka 5 min|
-|Aligment   | Week 15 |BWA 15 min|
-|Differential Expression   | Week 16 | Htseq 2-7 h |
-
+|Annotation   | Week 16 |Prokka 5 min|
+|Aligment   | Week 16 |BWA 15 min|
+|Differential Expression   | Week 18 | Htseq 2-7 h |
+|Presentation   | Week 21 | ...|
+|Project report   | Week 20 | ...|
 - attention to checkpoints
 - plan for long running times
 seminar
