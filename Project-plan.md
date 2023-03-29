@@ -44,7 +44,7 @@
 |1| Alignment   | FASTA || Blastn  |
 |2| Visualization    | Blast file ||Aretmic Act  |
 
-**6. Expression profiling**
+**6. Transcriptomics**
 || Analysis      | Input Data|Output data |  Software   |
 |:----:| :---        |:----:|    :----:   |          ---: |
 |1| RNA-seq mapping   | Raw DNA-seq + Assembly|Mapping (bam)| BWA  |
