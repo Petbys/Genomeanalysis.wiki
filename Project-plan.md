@@ -20,6 +20,7 @@
 |2| Preprossing     | FASTQ |FASTQ| Trimmomatic  |
 |3| Quality check     | FASTQ |Graph| FastQC  |
 
+
 **2. Genome assembly**
 | | Analysis      | Input Data|Output data | Software   |
 |:----:| :---        |:----:|    :----:   |           ---: |
@@ -33,16 +34,19 @@
 |1| Assembly evaluation     |All assemblies| Evaluation | [Quast](https://quast.sourceforge.net/docs/manual.html)  |
 |2| Visualization    | Assembly |Graph| MUMmerplot  |
 
+
 **4. Annotation**
 | | Analysis      | Input Data|Output data |  Software   |
 |:----:| :---        |:----:|    :----:   |          ---: |
 |1| Annotation    | Assembly || Prokka  |
+
 
 **5. Synteny**
 || Analysis      | Input Data|Output data |  Software   |
 |:----:| :---        |:----:|    :----:   |          ---: |
 |1| Alignment   | FASTA || Blastn  |
 |2| Visualization    | Blast file ||Aretmic Act  |
+
 
 **6. Transcriptomics**
 || Analysis      | Input Data|Output data |  Software   |
@@ -53,6 +57,7 @@
 |4| Tn-seq mapping   | Raw Tn-seq + Assembly|Mapping (bam)| BWA  |
 |5| Tn-seq Read counting    | Mapping(bam)|Counting|HTseq  |
 |6| Tn-seq analysis   | ... ||DeSeq2  |
+
 
 Number of reads in RNA number of trancripts
 number of reads in Tn count of bacterial cells, sequencing only transposon
