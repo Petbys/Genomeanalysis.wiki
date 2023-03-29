@@ -14,40 +14,43 @@
  Illumina, PacBio and Nanopore genome sequence data,
 ## Method - Analysis/softwares
 **1. Preprocessing**
-| | Analysis      | Data | Software   |
-|:----:| :---        |    :----:   |          ---: |
-|1| Quality check     | FASTQ | FastQC  |
-|2| Preprossing     | FASTQ | Trimmomatic  |
-|3| Quality check     | FASTQ | FastQC  |
+| | Analysis      | Input Data|Output data | Software   |
+|:----:| :---        |:----:|    :----:   |          ---: |
+|1| Quality check     | FASTQ| Graph | FastQC  |
+|2| Preprossing     | FASTQ |FASTQ| Trimmomatic  |
+|3| Quality check     | FASTQ |Graph| FastQC  |
 
 **2. Genome assembly**
-| | Analysis      | Data | Software   |
-|:----:| :---        |    :----:   |          ---: |
-|1| Genome assembly PacBio and Nanopore      | FASTA | Canu  |
-|2| Genome assembly Illumina      |  FASTQ| Spades  |
-|3| Combine and align assemblies      |  BAM| BWA,Pilon  |
+| | Analysis      | Input Data|Output data | Software   |
+|:----:| :---        |:----:|    :----:   |           ---: |
+|1| Genome assembly PacBio and Nanopore      | Raw sequence |Reads, contigs, [more](https://canu.readthedocs.io/en/latest/tutorial.html#outputs)| Canu  |
+|2| Genome assembly Illumina      |  Raw Illumina + Canu assembly|Contigs, Scaffolds, [more](https://cab.spbu.ru/files/release3.12.0/manual.html#sec3.5) | Spades  |
+|3| Combine and align assemblies, Polish      |  Trimmed Illumina + Assembly|Polished alignment| BWA -> Samtools  |
+|4| Combine and align assemblies, Polish     |  Trimmed Illumina + Assembly|Polished alignment| Pilon  |
 
 **3. Evaluation**
-|| Analysis      | Data | Software   |
-|:----:| :---        |    :----:   |          ---: |
-|1| Assembly evaluation     | Assembly | Quast  |
-|2| Visualization    | Assembly | MUMmerplot  |
+|| Analysis      | Input Data|Output data |  Software   |
+|:----:| :---        |:----:|    :----:   |          ---: |
+|1| Assembly evaluation     || Assembly | Quast  |
+|2| Visualization    | Assembly || MUMmerplot  |
 
 **4. Annotation**
-| | Analysis      | Data | Software   |
-|:----:| :---        |    :----:   |          ---: |
-|1| Annotation    | Assembly | Prokka  |
+| | Analysis      | Input Data|Output data |  Software   |
+|:----:| :---        |:----:|    :----:   |          ---: |
+|1| Annotation    | Assembly || Prokka  |
 
-|| Analysis      | Data | Software   |
-|:----:| :---        |    :----:   |          ---: |
-|1| Alignment   | FASTA | Blastn  |
-|2| Visualization    | Blast file |Aretmic Act  |
+**5. Synteny**
+|| Analysis      | Input Data|Output data |  Software   |
+|:----:| :---        |:----:|    :----:   |          ---: |
+|1| Alignment   | FASTA || Blastn  |
+|2| Visualization    | Blast file ||Aretmic Act  |
 
-|6. Expression profiling| Analysis      | Data | Software   |
-|:----:| :---        |    :----:   |          ---: |
-|1| RNA-seq mapping   | FASTQ,FASTA| Samtools,BWA  |
-|2| Read counting    | Blast file |HTseq  |
-|2| Differential expression    | ... |DeSeq2  |
+**6. Expression profiling**
+|| Analysis      | Input Data|Output data |  Software   |
+|:----:| :---        |:----:|    :----:   |          ---: |
+|1| RNA-seq mapping   | FASTQ,FASTA|| Samtools,BWA  |
+|2| Read counting    | Blast file ||HTseq  |
+|2| Differential expression    | ... ||DeSeq2  |
 
 
 ## time frame
