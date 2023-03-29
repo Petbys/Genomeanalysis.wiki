@@ -72,7 +72,7 @@ number of reads in Tn count of bacterial cells, sequencing only transposon
 |Project report   | 17/5-2023 | ...|
 
 ## Data management plan
-The [Folder structure](https://github.com/Petbys/Genomeanalysis/blob/main/folders_structure.txt) showcases how the filed are stored.
+The [Folder structure](https://github.com/Petbys/Genomeanalysis/blob/main/folders_structure.txt) showcases how the files are stored.
 Raw data are kept in their original directory and outputs from analyses are kept in their analyses corresponding directories.
 
 
