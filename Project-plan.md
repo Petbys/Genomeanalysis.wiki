@@ -47,29 +47,30 @@
 **6. Expression profiling**
 || Analysis      | Input Data|Output data |  Software   |
 |:----:| :---        |:----:|    :----:   |          ---: |
-|1| RNA-seq mapping   | FASTQ,FASTA|| Samtools,BWA  |
-|2| Read counting    | Blast file ||HTseq  |
-|2| Differential expression    | ... ||DeSeq2  |
+|1| RNA-seq mapping   | Raw DNA-seq + Assembly|Mapping (bam)| BWA  |
+|2| RNA-seq Read counting    | Mapping(bam)|Counting|HTseq  |
+|3| RNA-seq Differential expression    | ... ||DeSeq2  |
+|4| Tn-seq mapping   | Raw Tn-seq + Assembly|Mapping (bam)| BWA  |
+|5| Tn-seq Read counting    | Mapping(bam)|Counting|HTseq  |
+|6| Tn-seq analysis   | ... ||DeSeq2  |
 
-
+Number of reads in RNA number of trancripts
+number of reads in Tn count of bacterial cells, sequencing only transposon
 ## time frame
 
-|Task|  Date| Planned time for analyses   |
+|Task|  Deadline| Planned time for analyses   |
 |:---|     :----:   |          ---: |
-|Project planing|   Week 13 | ...|
-|Preprocessing| Week 14    |50 min per file  |
-|Genome assembly    | Week 15 |Spades 2h, Canu 2h |
-|Evaluation   | Week 15 |Quast 15 min, MUMmerplot 5 min |
-|Annotation   | Week 16 |Prokka 5 min|
-|Aligment   | Week 16 |BWA 15 min|
-|Differential Expression   | Week 18 | Htseq 2-7 h |
-|Presentation   | Week 21 | ...|
-|Project report   | Week 20 | ...|
-- attention to checkpoints
-- plan for long running times
-seminar
-project planning
-execution
+|Project planing|   29/3-2023 | ...|
+|Preprocessing|  13/4-2023   |50 min per file  |
+|Genome assembly    | 13/4-2023 |Spades 2h, Canu 2h |
+|Evaluation   | 13/4-2023 |Quast 15 min, MUMmerplot 5 min |
+|Annotation   | 13/4-2023 |Prokka 5 min|
+|Alignment   | 13/4-2023 |pilon 30 min|
+|Synteny comparison   | 19/4-2023 | ... |
+|Differential Expression   | 10/5-2023| Htseq 2-7 h |
+|Presentation   | 17/5-2023| ...|
+|Project report   | 17/5-2023 | ...|
+
 ## Data management plan
 The folder structure showcases how the filed are stored.
 Raw data are kept in their original directory and outputs from analyses are kept in their analyses corresponding directories.
