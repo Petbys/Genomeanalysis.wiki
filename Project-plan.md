@@ -5,11 +5,11 @@
 **Sample** The vancomycin resistant E745 strain of _Enterococcus faecium_ was used in the study. The strain was gather from a - clade A-1 strain (concluded from assembly and phylogeny) that was isolated from a rectal swab of a patient (nephrology ward, Netherlands, 2000). The sample was grown in heat treated human serum and brain heart infusion broth at 37°C. 
 ***
 **Data** The data used in this project is comprised of the following
-| Type      | Technique | Data   |
-| :---        |    :----:   |          ---: |
-| Genome sequencing    |Illumina, PacBio, Nanopore | FASTQ,BAM  |
-| RNA-seq      | Illumina | FASTQ   |
-| Tn-seq      | Illumina | FASTQ   |
+| Type      | medium|Technique | Data   |
+| :---        |    :----:   | :----:   |          ---: |
+| Genome sequencing|BHI    |Illumina, PacBio, Nanopore | FASTQ  |
+| RNA-seq      |BH, Human serum| Illumina | FASTQ   |
+| Tn-seq      |BHI, Human serum, serum| Illumina | FASTQ   |
 
  Illumina, PacBio and Nanopore genome sequence data,
 ## Method - Analysis/softwares
