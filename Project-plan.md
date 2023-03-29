@@ -2,7 +2,7 @@
 ## Overview of the project
 **Aim** The aim with this project is to assemble the genome of _Enterococcus faecium E745_ strain and investigate the gene expression levels under growth in different mediums based on the profiling techniques RNA-seq and Tn-seq. Using the data gathered in the article _RNA-seq and Tn-seq reveal fitness determinants of vancomycin-resistant Enterococcus faecium during growth in human serum_ by Zhang et al, this project will further investigate the reproducibility of the results and analyses presented in the the article. 
 ***
-**Sample** The vancomycin resistant E745 strain of _Enterococcus faecium_ was used in the study. The strain was gather from a - clade A-1 strain (concluded from assembly and phylogeny) that was isolated from a rectal swab of a patient (nephrology ward, Netherlands, 2000). The sample was grown in heat treated human serum and brain heart infusion broth at 37°C. 
+**Sample** The vancomycin resistant E745 strain of _Enterococcus faecium_ was used in the study. The strain was gather from a - clade A-1 strain (concluded from assembly and phylogeny) that was isolated from a rectal swab of a patient. The sample was grown in heat treated human serum and brain heart infusion broth at 37°C. 
 ***
 **Data** The data used in this project is comprised of the following
 | Type      | medium|Technique | Data   |
