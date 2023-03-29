@@ -24,15 +24,14 @@
 | | Analysis      | Input Data|Output data | Software   |
 |:----:| :---        |:----:|    :----:   |           ---: |
 |1| Genome assembly PacBio and Nanopore      | Raw sequence |Reads, contigs, [more](https://canu.readthedocs.io/en/latest/tutorial.html#outputs)| Canu  |
-|2| Genome assembly Illumina      |  Raw Illumina + Canu assembly|Contigs, Scaffolds, [more](https://cab.spbu.ru/files/release3.12.0/manual.html#sec3.5) | Spades  |
-|3| Combine and align assemblies, Polish      |  Trimmed Illumina + Assembly|Polished alignment| BWA -> Samtools  |
-|4| Combine and align assemblies, Polish     |  Trimmed Illumina + Assembly|Polished alignment| Pilon  |
+|2| Genome assembly Nanopore Illumina      |  Raw Illumina + Nanopore|Contigs, Scaffolds, [more](https://cab.spbu.ru/files/release3.12.0/manual.html#sec3.5) | Spades  |
+|3| Combine and align assemblies, Polish     |  Trimmed Illumina + Assembly|Polished alignment| [Pilon](https://denbi-nanopore-training-course.readthedocs.io/en/latest/polishing/medaka/pilon.html) |
 
 **3. Evaluation**
 || Analysis      | Input Data|Output data |  Software   |
 |:----:| :---        |:----:|    :----:   |          ---: |
-|1| Assembly evaluation     || Assembly | Quast  |
-|2| Visualization    | Assembly || MUMmerplot  |
+|1| Assembly evaluation     |All assemblies| Evaluation | [Quast](https://quast.sourceforge.net/docs/manual.html)  |
+|2| Visualization    | Assembly |Graph| MUMmerplot  |
 
 **4. Annotation**
 | | Analysis      | Input Data|Output data |  Software   |
