@@ -13,3 +13,5 @@ uk.ac.babraham.FastQC.Sequence.SequenceFormatException: ID line didn't start wit
         at uk.ac.babraham.FastQC.Analysis.OfflineRunner.processFile(OfflineRunner.java:159)
         at uk.ac.babraham.FastQC.Analysis.OfflineRunner.<init>(OfflineRunner.java:121)
         at uk.ac.babraham.FastQC.FastQCApplication.main(FastQCApplication.java:316)
+### Canu
+genome size 3.2 mb https://www.ncbi.nlm.nih.gov/assembly/GCA_001750885.1
