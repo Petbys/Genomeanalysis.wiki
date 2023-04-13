@@ -43,3 +43,15 @@ To check the quality, quast was applied to the assemblies. Together with referen
 ### Pilon
 Pilon [manual](https://github.com/broadinstitute/pilon/wiki/Requirements-&-Usage)
 Illumina reads were mapped to the canu assembled gemnome to polish the alignment. 
+
+In order to do the polishing, the Illumina reads are mapped to the canu alignment. And the aligned Illumina reads are sorted and converted to .bam format
+
+    bwa index $Assembly
+    bwa mem $Assembly $Illumina_reads > Illumina_reference_aligned.sam
+    samtools view -b Illumina_reference_aligned.sam > Illumina_reference_aligned.bam
+    samtools sort -o Illumina_reference_aligned.sorted.bam Illumina_reference_aligned.bam
+    samtools index Illumina_reference_aligned.sorted.bam
+
+Then pilon can be run with the --frags setting for paired Illumina reads
+
+    java -jar $PILON_HOME/pilon.jar --genome $input --frags Illumina_reference_aligned.sorted.bam --outdir $output
