@@ -20,6 +20,11 @@ Settings used: Illumina clip is based on the library prep method used for HiSeq 
 ## Assembly
 ### Canu
 genome size 3.2 mb https://www.ncbi.nlm.nih.gov/assembly/GCA_001750885.1
+Both PacBio and Nanopore reads used for the genome assembly.
+
+    canu -p E745_2 -d $output genomeSize=3.2m -nanopore $read1 -pacbio $read2 $read3 $read4 $read5 $read6 $read_7
+
+The assembly produced 10 contigs with size .... With a completeness of roughly 85 %. Because of this, further polishing will be conducted with the supplementary Illumina reads.
 
 ### Spades
 
@@ -28,3 +33,13 @@ genome size 3.2 mb https://www.ncbi.nlm.nih.gov/assembly/GCA_001750885.1
     -2 Illumina_read2 \
     --nanopore Nanopore_read \
     -o $output
+
+## Evalutation
+
+### Quast
+To check the quality, quast was applied to the assemblies. Together with reference genome [Genome](https://www.ncbi.nlm.nih.gov/data-hub/genome/?taxon=1352&reference_only=true)
+
+## Polishing
+### Pilon
+Pilon [manual](https://github.com/broadinstitute/pilon/wiki/Requirements-&-Usage)
+Illumina reads were mapped to the canu assembled gemnome to polish the alignment. 
