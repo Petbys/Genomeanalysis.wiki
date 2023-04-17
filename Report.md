@@ -18,6 +18,7 @@ Quality analysis of raw Illumina reads - good
 Settings used: Illumina clip is based on the library prep method used for HiSeq sequencing. PE based on paired end reads
 
 ## Assembly
+There are several different assembly methods available. With the data provided in this project, short Illumina reads and longer PacBio and Nanopore, there are two main methods that has been chosen. Those are Canu and Spades. Canu uses the Pacbio and Nanopore reads to create an assembly that is later polished using Pilon. Spades uses Nanopore and Illumina reads to create the assembly. These two methods will be evaluated and then the best of the two assemblies will be chosen to be annotated.
 ### Canu
 genome size 3.2 mb https://www.ncbi.nlm.nih.gov/assembly/GCA_001750885.1
 Both PacBio and Nanopore reads used for the genome assembly.
