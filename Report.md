@@ -1,6 +1,7 @@
 # Results
 
 ## Preprocessing - Quality analysis of reads
+Before the reads are used to create an assembled genome, the quality of the reads has to be evaluated. Then the reads will be trimmed and evaluated again to investigate if there is any segments of questionable quality.
 ### FastQC
 Quality analysis of raw Illumina reads - good
 
