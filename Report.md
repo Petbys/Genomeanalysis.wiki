@@ -36,10 +36,6 @@ The assembly produced 10 contigs with size .... With a completeness of roughly 8
     --nanopore Nanopore_read \
     -o $output
 
-## Evalutation
-
-### Quast
-To check the quality, quast was applied to the assemblies. Together with reference genome [Genome](https://www.ncbi.nlm.nih.gov/data-hub/genome/?taxon=1352&reference_only=true)
 
 ## Polishing
 ### Pilon
@@ -57,3 +53,26 @@ In order to do the polishing, the Illumina reads are mapped to the canu alignmen
 Then pilon can be run with the --frags setting for paired Illumina reads
 
     java -jar $PILON_HOME/pilon.jar --genome $input --frags Illumina_reference_aligned.sorted.bam --outdir $output
+
+## Evalutation
+
+### Quast
+To check the quality, quast was applied to the assemblies. Together with reference genome [Genome](https://www.ncbi.nlm.nih.gov/data-hub/genome/?taxon=1352&reference_only=true)
+
+- difficult to draw conclusions about the assembly
+
+### MUMmerplot
+Visualize the contiguity. 
+
+
+### Artemis ACT
+BLASTn first to create alignment and then visualize using Artemis
+
+### Fix inversions - later
+Map pacbio using minimap2
+Visualize using igv and see cutog
+
+## Annotation
+
+### Prokka
+
