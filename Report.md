@@ -75,4 +75,10 @@ Visualize using igv and see cutog
 ## Annotation
 
 ### Prokka
+Results from prokka is later used in the expression profiling.
 
+## RNA-Mapping
+
+### Burrow-Wheeler Aligner
+
+The sample consists of 3 sequencing runs for each of the two mediums, BH and serum. The raw RNA data used in this project is generated from Trimmomatic. Hence the RNA data that is used for the mapping is the paired output from Trimmomatic. The 6 different sequencing data is run separately using BWA mem.
