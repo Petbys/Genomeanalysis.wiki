@@ -86,5 +86,8 @@ The sample consists of 3 sequencing runs for each of the two mediums, BH and ser
 ### Read-count
 
 ### HTseq
-Input: Prokka output - annotated genome.
+Input: Prokka output - annotated genome and mapping
+The mapping is sorted after position by default in samtools - -r pos
+-t CDS: bacteria - no exon and introns only CDS
+
 
