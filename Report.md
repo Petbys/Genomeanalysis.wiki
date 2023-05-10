@@ -90,4 +90,5 @@ Input: Prokka output - annotated genome and mapping
 The mapping is sorted after position by default in samtools - -r pos
 -t CDS: bacteria - no exon and introns only CDS
 
+### Expression profiling
 
