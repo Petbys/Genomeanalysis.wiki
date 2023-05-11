@@ -39,3 +39,12 @@ It was executed using the following command:
     spades.py -1 Illumina_read1 -2 Illumina_read2 --nanopore Nanopore_read -o $output
 
 
+# Polishing - Pilon
+
+Pilon [manual](https://github.com/broadinstitute/pilon/wiki/Requirements-&-Usage) Illumina reads were mapped to the canu assembled gemnome to polish the alignment.
+
+In order to do the polishing, the Illumina reads are mapped to the canu alignment. And the aligned Illumina reads are sorted and converted to .bam format
+
+Then pilon can be run with the --frags setting for paired Illumina reads
+
+    java -jar $PILON_HOME/pilon.jar --genome $input --frags Illumina_reference_aligned.sorted.bam --outdir $output
