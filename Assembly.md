@@ -15,17 +15,20 @@ The initial Canu assembly was executed using the following command:
 The input for the approximate genome size is utilized and set to the size of the genome of the reference.
 ## Results
 The top 10 largest contigs produced by Canu are displayed in the following table
-#tigID  tigLen  coverage        tigClass        sugRept sugBubb sugCirc numChildren
-1       2767054 39.02   contig  no      no      yes     13160
-6       14593   2.69    contig  no      yes     no      5
-8       40319   30.53   contig  no      no      yes     158
-9       16040   9.74    contig  no      no      yes     22
-10      14926   5.79    contig  no      no      yes     12
-11      32210   13.08   contig  no      no      no      53
-12      17977   9.04    contig  no      no      no      25
-14      26481   10.74   contig  no      no      no      38
-760     234792  24.82   contig  no      no      no      713
-761     12295   13.85   contig  yes     no      no      21
 
+| #tigID | tigLen | coverage | tigClass | sugRept | sugBubb | sugCirc | numChildren |
+| ------ | ------ | -------- | -------- | ------- | ------- | ------- | ----------- |
+| 1      | 2767054| 39.02    | contig   | no      | no      | yes     | 13160       |
+| 6      | 14593  | 2.69     | contig   | no      | yes     | no      | 5           |
+| 8      | 40319  | 30.53    | contig   | no      | no      | yes     | 158         |
+| 9      | 16040  | 9.74     | contig   | no      | no      | yes     | 22          |
+| 10     | 14926  | 5.79     | contig   | no      | no      | yes     | 12          |
+| 11     | 32210  | 13.08    | contig   | no      | no      | no      | 53          |
+| 12     | 17977  | 9.04     | contig   | no      | no      | no      | 25          |
+| 14     | 26481  | 10.74    | contig   | no      | no      | no      | 38          |
+| 760    | 234792 | 24.82    | contig   | no      | no      | no      | 713         |
+| 761    | 12295  | 13.85    | contig   | yes     | no      | no      | 21          |
+
+These 10 contigs correspond to a coverage of 179.39%
 # Assembly with Spades
 Spades uses Nanopore and Illumina reads to create the assembly. These two methods will be evaluated and then the best of the two assemblies will be chosen to be annotated.
