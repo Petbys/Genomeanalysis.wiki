@@ -30,4 +30,12 @@ To check the quality, quast was applied to all the assemblies. Together with ref
 
 # ACT
 
-#
+## Pilon 
+
+![ACT_Canu_Pilon](https://github.com/Petbys/Genomeanalysis/blob/main/act_Canu_pilon_cutoff_11188.png)
+
+![](https://github.com/Petbys/Genomeanalysis/blob/main/act_Canu_pilon_cutoff_11188.png)
+
+![](https://github.com/Petbys/Genomeanalysis/blob/main/act_Canu_pilon_cutoff_11188.png)
+
+![](https://github.com/Petbys/Genomeanalysis/blob/main/act_Canu_pilon_cutoff_11188.png)
