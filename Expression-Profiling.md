@@ -24,3 +24,7 @@ The sample consists of 3 sequencing runs for each of the two mediums, brain hear
 
 
 ## Expression profiling
+
+
+![Log fold change](https://github.com/Petbys/Genomeanalysis/blob/main/LFCvsCounts.png)
+
