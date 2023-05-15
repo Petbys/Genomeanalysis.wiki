@@ -16,4 +16,11 @@ The sample consists of 3 sequencing runs for each of the two mediums, brain hear
 
 ## HTseq
 
+    for file in $BWA_Dir/*.bam 
+    do
+    base=$(basename "$file" .bam)
+    htseq-count -f bam -r pos -i locus_tag -t CDS -c ${base}_count.csv $file $Annotation
+    done
+
+
 ## Expression profiling
