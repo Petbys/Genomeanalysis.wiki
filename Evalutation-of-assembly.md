@@ -1,9 +1,13 @@
 # Quast
 
-To check the quality, quast was applied to all the assemblies. Together with reference genome [Genome](https://www.ncbi.nlm.nih.gov/data-hub/genome/?taxon=1352&reference_only=true)
+To check the quality, quast was run for all the assemblies. Together with reference genome [Genome](https://www.ncbi.nlm.nih.gov/data-hub/genome/?taxon=1352&reference_only=true) the following command was run.
+
+    quast.py $input -r $reference -o $output --gene-finding
+
+For all the assemblies, the visualization with quast showed that there were a lot of misassemblies. So to further investigate the quality of the assemblies, MUMmer plot was used.
+
 
 ## Canu
-
 
 
 ## Spades
@@ -12,6 +16,11 @@ To check the quality, quast was applied to all the assemblies. Together with ref
 
 
 # MUMmerplot
+
+MUMmer generates a dot plot that is used to visualize the contiguity of the assembly compared to the reference genome.
+
+    nucmer --mum -p nucmer_spades $reference $input
+    mummerplot -p nucmer_spades --png -l ./nucmer_spades.delta
 
 
 ## Canu
@@ -27,6 +36,8 @@ To check the quality, quast was applied to all the assemblies. Together with ref
 ## Canu + Pilon
 
 ![Pilon](https://github.com/Petbys/Genomeanalysis/blob/main/nucmer_plion.png)
+
+The plots of the two different assemblies gave different similarity toward the reference genome. Canu + Pilon had a good sequence similarity however with translocations and inversions. Whilst the Spades assembly has very good synteny with worse contiguity and sequence identity toward the reference.
 
 # ACT
 
