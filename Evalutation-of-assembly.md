@@ -43,6 +43,14 @@ The plots of the two different assemblies gave different similarity toward the r
 
 ACT is used to visualize the alignment of the assembled genome to the reference genome.
 
+In order to visualize the synteny comparison with ACT, a blast alignment must first be conducted.
+A local database with 
+    makeblastdb -in $reference -title Assembly_db -dbtype nucl -out $output/Assembly_db
+    cd $output
+    blastn -db Assembly_db -query $input1 -out $output/Canu_Pilon_blast.blastn -outfmt 6
+    blastn -db Assembly_db -query $input2 -out $output/Spades_blast.blastn -outfmt 6
+ 
+
 ## Pilon 
 
 ![ACT_Canu_Pilon](https://github.com/Petbys/Genomeanalysis/blob/main/act_Canu_pilon_cutoff_11188.png)
