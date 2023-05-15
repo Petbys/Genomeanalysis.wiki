@@ -9,9 +9,9 @@ For all the assemblies, the visualization with quast showed that there were a lo
 
 ## Canu
 
-The Canu assembly resulted in 10 contigs off with the longest being 2767054 bp long. The long contig most likely corresponds to the bacterial chromosomes and the remaining ones, shorter than 50000 bp, corresponds to the 8 plasmids present in the E745 strain.
+The Canu assembly resulted in 10 contigs of with the longest being 2 767 054 bp long. The long contig most likely corresponds to the bacterial chromosomes and the remaining ones, shorter than 50 000 bp, corresponds to the 8 plasmids present in the E745 strain.
 
-One of the contigs is misassembled. This contig is 2767054 long. Which means that there has been a duplication of the chormosome sequence.
+One of the contigs is misassembled. This contig is 2 767 054 long. Which means that there has been a duplication of the chormosome sequence.
 
 ## Spades
 
