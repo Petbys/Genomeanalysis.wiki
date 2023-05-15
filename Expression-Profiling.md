@@ -25,7 +25,13 @@ For the expression profiling HTseq is used to count genes in the annotated genom
     done
 
 
-## Expression profiling
+# Expression profiling
+
+The counts of the expressed genes are exported to DESeq2 for statistical analysis of the expression.
+
+## DESeq2
+
+Taking the 30 genes with highest difference in expression. 
 
     sigRes <- res[which(res$padj < 0.001 & (res$log2FoldChange < -5 | res$log2FoldChange > 7)),]
 
