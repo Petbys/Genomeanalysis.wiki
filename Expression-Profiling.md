@@ -1,0 +1,19 @@
+# RNA Mapping
+
+## Burrows-Wheeler Aligner
+
+The sample consists of 3 sequencing runs for each of the two mediums, brain heart infusion and human blood serum. The raw RNA data used in this project is generated from Trimmomatic. Hence the RNA data that is used for the mapping is the paired output from Trimmomatic. The 6 different sequencing data is run separately using BWA mem.
+
+    bwa mem $Assembly $RNA_1_1_BH $RNA_1_2_BH | samtools view -b | samtools sort -o $Output/RNA_map_BH_paired_ERR1797972.bam
+    bwa mem $Assembly $RNA_2_1_BH $RNA_2_2_BH | samtools view -b | samtools sort -o $Output/RNA_map_BH_paired_ERR1797973.bam
+    bwa mem $Assembly $RNA_3_1_BH $RNA_3_2_BH | samtools view -b | samtools sort -o $Output/RNA_map_BH_paired_ERR1797974.bam
+
+    bwa mem $Assembly $RNA_1_1_Serum $RNA_1_2_Serum | samtools view -b | samtools sort -o $Output/RNA_map_Serum_paired_ERR1797969.bam
+    bwa mem $Assembly $RNA_2_1_Serum $RNA_2_2_Serum | samtools view -b | samtools sort -o $Output/RNA_map_Serum_paired_ERR1797970.bam
+    bwa mem $Assembly $RNA_3_1_Serum $RNA_3_2_Serum | samtools view -b | samtools sort -o $Output/RNA_map_Serum_paired_ERR1797971.bam
+
+# RNA Count
+
+## HTseq
+
+## Expression profiling
