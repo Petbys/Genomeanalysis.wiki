@@ -20,6 +20,12 @@ The trimming of the Illumina reads is performed using the Trimmomatic software w
 
 The ILLUMINACLIP setting was chosen after the TruSeq3 library that was used in the sequencing. 
 
+ How many reads have been discarded after trimming?
+- How can this affect your future analyses and results?
+- How is the quality of your data after trimming?
+- What do the LEADING, TRAILING and SLIDINGWINDOW options do?
+
+
 ## FastQC after Trimmomatic
 
 There was no significant difference in the trimming, if something it unnecessarily removed segments of the sequecne. Hence, the initial reads will be used in the assembly.
