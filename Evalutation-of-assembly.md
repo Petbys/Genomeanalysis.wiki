@@ -15,6 +15,8 @@ One of the contigs is misassembled. This contig is 2767054 long. Which means tha
 
 ## Spades
 
+The spade assembly resulted in 79 contigs.
+
 ## Canu + Pilon
 
 
@@ -31,6 +33,7 @@ MUMmer generates a dot plot that is used to visualize the contiguity of the asse
 
 
 ## Spades
+
 
 
 ![Spades](https://github.com/Petbys/Genomeanalysis/blob/main/nucmer_spades.png)
