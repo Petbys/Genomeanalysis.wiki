@@ -14,6 +14,8 @@ The sample consists of 3 sequencing runs for each of the two mediums, brain hear
 
 # RNA Count
 
+For the expression profiling HTseq is used to count genes in the annotated genome to which the RNA reads are mapped.
+
 ## HTseq
 
     for file in $BWA_Dir/*.bam 
@@ -25,6 +27,7 @@ The sample consists of 3 sequencing runs for each of the two mediums, brain hear
 
 ## Expression profiling
 
+    sigRes <- res[which(res$padj < 0.001 & (res$log2FoldChange < -5 | res$log2FoldChange > 7)),]
 
 ![Log fold change](https://github.com/Petbys/Genomeanalysis/blob/main/LFCvsCounts.png)
 
