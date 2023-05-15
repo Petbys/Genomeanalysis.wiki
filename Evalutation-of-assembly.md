@@ -44,7 +44,8 @@ The plots of the two different assemblies gave different similarity toward the r
 ACT is used to visualize the alignment of the assembled genome to the reference genome.
 
 In order to visualize the synteny comparison with ACT, a blast alignment must first be conducted.
-A local database with 
+A local database with the reference genome is set up and which is then used to align the assembly with.
+
     makeblastdb -in $reference -title Assembly_db -dbtype nucl -out $output/Assembly_db
     cd $output
     blastn -db Assembly_db -query $input1 -out $output/Canu_Pilon_blast.blastn -outfmt 6
