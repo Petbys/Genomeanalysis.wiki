@@ -30,7 +30,7 @@ The top 10 largest contigs produced by Canu are displayed in the following table
 | 761    | 12295  | 13.85    | contig   | yes     | no      | no      | 21          |
 
 These 10 contigs correspond to a coverage of 179.39%
-# Assembly with Spades
+# Assembly - Spades
 Spades uses Nanopore and Illumina reads to create the assembly. These two methods will be evaluated and then the best of the two assemblies will be chosen to be annotated.
 
 
