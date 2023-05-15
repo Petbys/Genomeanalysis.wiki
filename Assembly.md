@@ -10,7 +10,7 @@ Canu uses the Pacbio and Nanopore reads to create an assembly that is later poli
 
 The initial Canu assembly was executed using the following command:
 
-   canu -p E745_2 -d $output genomeSize=3.2m -nanopore $read1 -pacbio $read2 $read3 $read4 $read5 $read6 $read_7
+    canu -p E745_2 -d $output genomeSize=3.2m -nanopore $read1 -pacbio $read2 $read3 $read4 $read5 $read6 $read_7
 
 The input for the approximate genome size is utilized and set to the size of the genome of the reference.
 ## Results
