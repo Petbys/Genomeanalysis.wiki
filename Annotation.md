@@ -1,5 +1,7 @@
 # Prokka
 
+Prokka is used to effeciently annotate the assembled genome with both function and structure based on related species or strains.
+
     prokka \
     --outdir /home/pette/Genome_Analysis_Local/Analyses/04_Annotation/Prokka_canu_pilon \
     --prefix /Canu_pilon_annotation_prokka \
