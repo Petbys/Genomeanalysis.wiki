@@ -1,9 +1,13 @@
 What information can you get from the plots and reports given by the assembler (if
 30
 you get any)? 
+
 - What intermediate steps generate informative output about the assembly? 
 
-- How many contigs do you expect? How many do you obtain? - What is the difference between a ‘contig’ and a ‘unitig’? 
+- How many contigs do you expect? How many do you obtain? 
+
+- What is the difference between a ‘contig’ and a ‘unitig’? 
+
 - What is the difference between a ‘contig’ and a ‘scaffold’? 
 
 - What are the k-mers? What k-mer(s) should you use? What are the problems and
