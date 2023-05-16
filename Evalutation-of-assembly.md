@@ -63,3 +63,9 @@ A local database with the reference genome is set up and which is then used to a
 ![ACT_Canu_Pilon](https://github.com/Petbys/Genomeanalysis/blob/main/act_Canu_pilon_cutoff_11188.png)
 
 This clearly visualizes that there is a significant amount of inversions and translocations between the assembled genome and the reference genome. Since the reference genome should be very similar to the strain that is investigated, the synten showcased in the image is most probably due to errors in the assembly
+
+## Spades
+
+
+![Spades](https://github.com/Petbys/Genomeanalysis/blob/main/act_spades_min_cutoff_2508.png)
+
