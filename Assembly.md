@@ -1,40 +1,3 @@
-What information can you get from the plots and reports given by the assembler (if you get any)? 
-
-
-
-- What intermediate steps generate informative output about the assembly? 
-
-
-
-- How many contigs do you expect? How many do you obtain? 
-
-In the paper by Zhang, the genome of the E745 strain is described to have one chromosome and 6 plasmids. Hence, a perfect assembly would obtain 7 contigs. Canu produces 10 contigs and Spades produced 79.
-
-- What is the difference between a ‘contig’ and a ‘unitig’? 
-
-contigs and unitigs are assembled DNA sequences, contigs are continuous stretches of a genome or chromosome obtained by assembling overlapping reads, whereas unitigs represent unique sequence paths through the assembly graph and are free from sequencing errors and ambiguities. Unitigs are more refined representations of the genome and are particularly useful for analyzing unique genomic features.
-
-- What is the difference between a ‘contig’ and a ‘scaffold’? 
-
- contigs are contiguous DNA sequences obtained by assembling reads, while scaffolds are representations of the assembly that connect and order contigs based on additional information. Contigs provide information about local regions of the genome, while scaffolds provide a higher-level organization and linkage between contigs. Scaffolding improves the contiguity and overall accuracy of the genome assembly by bridging gaps and providing insights into the relative positions and orientations of contigs.
-
-- What are the k-mers? What k-mer(s) should you use? What are the problems and
-benefits of choosing a small kmer? And a big k-mer?
-
-K-mers are contiguous subsequences of length k from the DNA sequence. The choice of k-mer size depends on the specific application and the characteristics of the sequence data. A smaller k-mer size (e.g., k=20) can reduce the chance of missing rare or low abundance sequences, increase the sensitivity of detection, and improve the accuracy of error correction. However, a small k-mer size can result in more false positives and increase the computational complexity of the analysis.
-
-On the other hand, a larger k-mer size (e.g., k=100) can reduce the number of false positives and increase the specificity of detection. It can also reduce the computational complexity of the analysis by reducing the number of k-mers that need to be considered. However, a larger k-mer size may miss rare or low abundance sequences, and it may result in less accurate error correction.
-
-Therefore, the choice of k-mer size should be carefully considered based on the specific application and the characteristics of the sequence data. 
-
-Canu 16-mer for correction, 22-mer for trimming and 22-mer for unitigging. Which all are of the smaller k-mer size.
-
-- Some assemblers can include a read-correction step before doing the assembly.
-What is this step doing? - How different do different assemblers perform for the same data? - Can you see any other letter apart from AGTC in your assembly? If so, what are
-those
-
-
-
 # Determining reference genome
 
 Utilizing a reference genome when assembling a denovo genome is beneficial. Since the E. Faecium is a well known species with plenty of assembled genomes publicly available it is possible to find a well annotated genome to reference. In this project this [genome ](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_009734005.1/) is a used as reference when assembling the genome of the E745 strain.
@@ -166,3 +129,39 @@ In order to do the polishing, the Illumina reads are mapped to the canu alignmen
 Then pilon can be run with the --frags setting for paired Illumina reads
 
     java -jar $PILON_HOME/pilon.jar --genome $input --frags Illumina_reference_aligned.sorted.bam --outdir $output
+
+# Questions
+What information can you get from the plots and reports given by the assembler (if you get any)? 
+
+
+
+- What intermediate steps generate informative output about the assembly? 
+
+
+
+- How many contigs do you expect? How many do you obtain? 
+
+In the paper by Zhang, the genome of the E745 strain is described to have one chromosome and 6 plasmids. Hence, a perfect assembly would obtain 7 contigs. Canu produces 10 contigs and Spades produced 79.
+
+- What is the difference between a ‘contig’ and a ‘unitig’? 
+
+contigs and unitigs are assembled DNA sequences, contigs are continuous stretches of a genome or chromosome obtained by assembling overlapping reads, whereas unitigs represent unique sequence paths through the assembly graph and are free from sequencing errors and ambiguities. Unitigs are more refined representations of the genome and are particularly useful for analyzing unique genomic features.
+
+- What is the difference between a ‘contig’ and a ‘scaffold’? 
+
+ contigs are contiguous DNA sequences obtained by assembling reads, while scaffolds are representations of the assembly that connect and order contigs based on additional information. Contigs provide information about local regions of the genome, while scaffolds provide a higher-level organization and linkage between contigs. Scaffolding improves the contiguity and overall accuracy of the genome assembly by bridging gaps and providing insights into the relative positions and orientations of contigs.
+
+- What are the k-mers? What k-mer(s) should you use? What are the problems and
+benefits of choosing a small kmer? And a big k-mer?
+
+K-mers are contiguous subsequences of length k from the DNA sequence. The choice of k-mer size depends on the specific application and the characteristics of the sequence data. A smaller k-mer size (e.g., k=20) can reduce the chance of missing rare or low abundance sequences, increase the sensitivity of detection, and improve the accuracy of error correction. However, a small k-mer size can result in more false positives and increase the computational complexity of the analysis.
+
+On the other hand, a larger k-mer size (e.g., k=100) can reduce the number of false positives and increase the specificity of detection. It can also reduce the computational complexity of the analysis by reducing the number of k-mers that need to be considered. However, a larger k-mer size may miss rare or low abundance sequences, and it may result in less accurate error correction.
+
+Therefore, the choice of k-mer size should be carefully considered based on the specific application and the characteristics of the sequence data. 
+
+Canu 16-mer for correction, 22-mer for trimming and 22-mer for unitigging. Which all are of the smaller k-mer size.
+
+- Some assemblers can include a read-correction step before doing the assembly.
+What is this step doing? - How different do different assemblers perform for the same data? - Can you see any other letter apart from AGTC in your assembly? If so, what are
+those
