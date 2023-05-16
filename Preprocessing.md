@@ -20,12 +20,27 @@ The trimming of the Illumina reads is performed using the Trimmomatic software w
 
 The ILLUMINACLIP setting was chosen after the TruSeq3 library that was used in the sequencing. 
 
- How many reads have been discarded after trimming?
-- How can this affect your future analyses and results?
-- How is the quality of your data after trimming?
-- What do the LEADING, TRAILING and SLIDINGWINDOW options do?
+Input Read Pairs: 1666667 Both Surviving: 1666347 (99,98%) Forward Only Surviving: 320 (0,02%) Reverse Only Surviving: 0 (0,00%) Dropped: 0 (0,00%)
 
 
 ## FastQC after Trimmomatic
 
 There was no significant difference in the trimming, if something it unnecessarily removed segments of the sequecne. Hence, the initial reads will be used in the assembly.
+
+
+- How many reads have been discarded after trimming?
+320 reads were dropped, of which all were reverse reads.
+
+
+- How can this affect your future analyses and results?
+As the quality of the reads does not differ that much before and after trimming, the assembly will be based on the untrimmed reads to not risk any loss in information.
+
+- How is the quality of your data after trimming?
+It is good, however, there is not a significant difference from before trimming.
+
+- What do the LEADING, TRAILING and SLIDINGWINDOW options do?
+**LEADING** Removes bases with low quality, from the 5' end. Here its set below quality 3
+**TRAILING** Removes bases with low quality, from the 3' end . Here its set below quality 3
+**SLIDING WINDOW** Scans the read for average quality of a 4-base wide sliding window below 15, where it cuts.
+
+
