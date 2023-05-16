@@ -1,6 +1,16 @@
 # Quality Analysis of reads
 Before the reads are used to create an assembled genome, the quality of the reads have to be evaluated. The quality of the reads will be analysed from the raw data and after trimming to see if there is any segments that has questionable quality.
 
+## Questions
+What is the structure of a FASTQ file?
+
+- How is the quality of the data stored in the FASTQ files? How are paired reads
+identified?
+
+ - How is the quality of your data? - What can generate the issues you observe in your data? Can these cause any
+problems during subsequent analyses?
+
+
 ## Initial FastQC
 The quality will be assessed using the FastQC program.
 
@@ -22,11 +32,7 @@ The ILLUMINACLIP setting was chosen after the TruSeq3 library that was used in t
 
 Input Read Pairs: 1666667 Both Surviving: 1666347 (99,98%) Forward Only Surviving: 320 (0,02%) Reverse Only Surviving: 0 (0,00%) Dropped: 0 (0,00%)
 
-
-## FastQC after Trimmomatic
-
-There was no significant difference in the trimming, if something it unnecessarily removed segments of the sequecne. Hence, the initial reads will be used in the assembly.
-
+## Questions
 
 - _How many reads have been discarded after trimming?_
 
@@ -47,5 +53,12 @@ It is good, however, there is not a significant difference from before trimming.
 **TRAILING** Removes bases with low quality, from the 3' end . Here its set below quality 3
 
 **SLIDING WINDOW** Scans the read for average quality of a 4-base wide sliding window below 15, where it cuts.
+
+## FastQC after Trimmomatic
+
+There was no significant difference in the trimming, if something it unnecessarily removed segments of the sequecne. Hence, the initial reads will be used in the assembly.
+
+
+
 
 
