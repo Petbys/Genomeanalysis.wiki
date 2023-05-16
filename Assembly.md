@@ -57,9 +57,32 @@ The top 10 largest contigs produced by Canu are displayed in the following table
 | 761    | 12295  | 13.85    | contig   | yes     | no      | no      | 21          |
 
 These 10 contigs correspond to a coverage of 179.39%
+
+|                              |                               |
+|------------------------------|-------------------------------|
+| # contigs (>= 10000 bp)      | 10                            |
+| # contigs (>= 25000 bp)      | 5                             |
+| # contigs (>= 50000 bp)      | 2                             |
+| Total length (>= 0 bp)       | 3176687                       |
+| Total length (>= 50000 bp)   | 3100856                       |
+| # contigs                    | 3001846                       |
+| Largest contig               | 10                            |
+| Total length                 | 3176687                       |
+| Reference length             | 2919198                       |
+| GC (%)                       | 37.75                         |
+| Reference GC (%)             | 37.88                         |
+| N50                          | 2767054                       |
+| L50                          | 1                             |
+| # misassemblies              | 190                           |
+| # misassembled contigs       | 1                             |
+| Misassembled contigs length  | 2767054                       |
+| # local misassemblies        | 37                            |
+| # unaligned contigs          | 3+7                           |
+| Unaligned length             | 577951                        |
+| Genome fraction (%)          | 84.947                        |
+
 # Assembly - Spades
 Spades uses Nanopore and Illumina reads to create the assembly. These two methods will be evaluated and then the best of the two assemblies will be chosen to be annotated.
-
 
 It was executed using the following command:
 
