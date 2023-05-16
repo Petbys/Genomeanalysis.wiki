@@ -12,6 +12,19 @@ The sample consists of 3 sequencing runs for each of the two mediums, brain hear
     bwa mem $Assembly $RNA_2_1_Serum $RNA_2_2_Serum | samtools view -b | samtools sort -o $Output/RNA_map_Serum_paired_ERR1797970.bam
     bwa mem $Assembly $RNA_3_1_Serum $RNA_3_2_Serum | samtools view -b | samtools sort -o $Output/RNA_map_Serum_paired_ERR1797971.bam
 
+## Questions
+What percentage of your reads map back to your contigs? Why do you think that
+is?
+- What potential issues can cause mRNA reads not to map properly to genes in the
+chromosome? Do you expect this to differ between prokaryotic and eukaryotic
+projects?
+- What percentage of reads map to genes?
+- How many reads do not map to genes? What does that mean? How does that
+relate to the type of sequencing data you are mapping?
+- What do you interpret from your read coverage differences across the genome?
+- Do you see big differences between replicates?
+
+
 # RNA Count
 
 For the expression profiling HTseq is used to count genes in the annotated genome to which the RNA reads are mapped.
@@ -23,6 +36,11 @@ For the expression profiling HTseq is used to count genes in the annotated genom
     base=$(basename "$file" .bam)
     htseq-count -f bam -r pos -i locus_tag -t CDS -c ${base}_count.csv $file $Annotation
     done
+## Questions
+What is the distribution of the counts per gene? Are most genes expressed? How
+many counts would indicate that a gene is expressed? - In the metagenomics project, the data doesn’t offer enough statistical power for a
+differential expression analysis. Why not? What can you still tell from the data only
+from the read counts?
 
 
 # Expression profiling
@@ -69,6 +87,15 @@ Taking the 30 genes with highest difference in expression.
 | MHPDDMCC_02282 | None | transmembrane transport | None | Membrane | TRUE |
 | MHPDDMCC_02968 | None | phosphoenolpyruvate-dependent sugar phosphotransferase system | protein-N(PI)-phosphohistidine-sugar phosphotransferase activity | membrane | FALSE |
 
+## Questions
+
+- If your expression results differ from those in the published article, why could it be?
+- How do the different samples and replicates cluster together?
+- What effect and implications has the p-value selection in the expression results?
+- What is the q-value and how does it differ from the p-value? Which one should you
+use to determine if the result is statistically significant? - Do you need a normalization step? What would you normalize against? Does
+DESeq do it? - What would you do to increase the statistical power of your expression analysis? - In the metagenomics project, the data doesn’t offer enough statistical power for a
+differential expression analysis. Why not? What can you still tell from the data?
 
 
 
