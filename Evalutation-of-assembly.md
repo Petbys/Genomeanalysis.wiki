@@ -44,7 +44,7 @@ One of the contigs is misassembled. This contig is 2,767,054 long.
 
 ## Spades
 
-The spade assembly resulted in 79 contigs. All of the being significantly smaller than the canu assembly. The largest one is only
+The Spades assembly resulted in 79 contigs. All of the being significantly smaller than the canu assembly. The largest one is only 550,349     nt long.
 
 ### Quast report
 
@@ -82,8 +82,10 @@ The spade assembly resulted in 79 contigs. All of the being significantly smalle
 
 ## Canu + Pilon
 
-The polishing with pilon did not have a significant impact on the assembly. It
+The polishing with pilon did not have a significant impact on the assembly. The resulting report is very similar to the Canu, however, with polishing with Illumina reads there is a higher likelihood of correct resemblance to the sequence genome. Hence, moving forward, the Canu + Pilon assembly will be used instead of the Canu assembly.
+
 ### Quast report
+
 | Metric                     | Value    |
 |----------------------------|----------|
 | contigs (>= 0 bp)          | 10       |
@@ -122,10 +124,16 @@ The polishing with pilon did not have a significant impact on the assembly. It
 - What do measures like N50, N90, etc. mean? How can they help you evaluate the
 quality of your assembly? Which measure is the best to summarize the quality of the assembly (N50, number of ORFs, completeness, total size, longest contig ...)
 
-- How does your assembly compare with the reference assembly? What can have
-caused the differences? - Why do you think your assembly is better/worse than the public one? - When running metaQuast for a metagenome, it may happen that very few contigsmap back to the reference genomes.
+The choice of the best measure to summarize the quality of an assembly depends on the specific goals and requirements of the analysis. The  overall contiguity is best summarized by the N50 measure. For gene content, completeness  or the number of ORFs may be more relevant. For these assembly, it is best to consider multiple metrics together to obtain a comprehensive evaluation of the assembly quality.
 
-- Is this expected? - Does that mean your assembly is bad? Why
+- How does your assembly compare with the reference assembly? What can have
+caused the differences? 
+
+The reference assembly has only one chromosome and one plasmid compared to the assembly of the E745 strain obtained in Zhangs paper. The Chromosome is assembled as one complete sequence using Canu + Pilon, however, as later showcased in the synteny comparison, there are both inversions and translocations in the sequence compared to the reference. Since the chromosome is circular, there is room for such synteny changes in the assembly. Which could be evaluated and fixed by remapping reads and trying to get a better alignment of the reads. 
+
+- Why do you think your assembly is better/worse than the public one? 
+
+
 
 # MUMmerplot
 
@@ -135,12 +143,7 @@ MUMmer generates a dot plot that is used to visualize the contiguity of the asse
     mummerplot -p nucmer_spades --png -l ./nucmer_spades.delta
 
 
-## Canu
-
-
-
 ## Spades
-
 
 
 ![Spades](https://github.com/Petbys/Genomeanalysis/blob/main/nucmer_spades.png)
@@ -150,7 +153,7 @@ MUMmer generates a dot plot that is used to visualize the contiguity of the asse
 
 ![Pilon](https://github.com/Petbys/Genomeanalysis/blob/main/nucmer_plion.png)
 
-The plots of the two different assemblies gave different similarity toward the reference genome. Canu + Pilon had a good sequence similarity however with translocations and inversions. Whilst the Spades assembly has very good synteny with worse contiguity and sequence identity toward the reference.
+The plots of the two different assemblies gave different similarity toward the reference genome. Canu + Pilon had a good sequence similarity and contiguity however with translocations and inversions. Whilst the Spades assembly has very good synteny with worse contiguity and sequence identity toward the reference.
 
 # ACT
 
@@ -176,7 +179,7 @@ This clearly visualizes that there is a significant amount of inversions and tra
 
 ![Spades](https://github.com/Petbys/Genomeanalysis/blob/main/act_spades_min_cutoff_2508.png)
 
- How relevant is the output format that you choose?
+- How relevant is the output format that you choose?
 - How do the resulting hits vary when you change the minimum e-value?
 - How is the alignment score calculated?
 - How important is the number of threads when you blast against a database, or
