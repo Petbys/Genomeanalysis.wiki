@@ -8,15 +8,15 @@ What information can you get from the plots and reports given by the assembler (
 
 - How many contigs do you expect? How many do you obtain? 
 
-In the paper by Zhang, the genome of the E745 strain is described to have one chromosome and 6 plasmids. Hence, a perfect assembly would obtain 7 contigs. 
+In the paper by Zhang, the genome of the E745 strain is described to have one chromosome and 6 plasmids. Hence, a perfect assembly would obtain 7 contigs. Canu produces 10 contigs and Spades produced 79.
 
 - What is the difference between a ‘contig’ and a ‘unitig’? 
 
-
+contigs and unitigs are assembled DNA sequences, contigs are continuous stretches of a genome or chromosome obtained by assembling overlapping reads, whereas unitigs represent unique sequence paths through the assembly graph and are free from sequencing errors and ambiguities. Unitigs are more refined representations of the genome and are particularly useful for analyzing unique genomic features.
 
 - What is the difference between a ‘contig’ and a ‘scaffold’? 
 
-
+ contigs are contiguous DNA sequences obtained by assembling reads, while scaffolds are representations of the assembly that connect and order contigs based on additional information. Contigs provide information about local regions of the genome, while scaffolds provide a higher-level organization and linkage between contigs. Scaffolding improves the contiguity and overall accuracy of the genome assembly by bridging gaps and providing insights into the relative positions and orientations of contigs.
 
 - What are the k-mers? What k-mer(s) should you use? What are the problems and
 benefits of choosing a small kmer? And a big k-mer?
@@ -83,6 +83,8 @@ These 10 contigs correspond to a coverage of 179.39%
 
 # Assembly - Spades
 Spades uses Nanopore and Illumina reads to create the assembly. These two methods will be evaluated and then the best of the two assemblies will be chosen to be annotated.
+
+Uses nanopore as scaffold to assemble Illumina reads
 
 It was executed using the following command:
 
