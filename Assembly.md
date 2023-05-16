@@ -55,6 +55,8 @@ These 10 contigs correspond to a coverage of 179.39%
 | Unaligned length             | 577951                        |
 | Genome fraction (%)          | 84.947                        |
 
+**10 contigs**, 
+
 # Assembly - Spades
 Spades uses Nanopore and Illumina reads to create the assembly. These two methods will be evaluated and then the best of the two assemblies will be chosen to be annotated.
 
@@ -131,13 +133,13 @@ Then pilon can be run with the --frags setting for paired Illumina reads
     java -jar $PILON_HOME/pilon.jar --genome $input --frags Illumina_reference_aligned.sorted.bam --outdir $output
 
 # Questions
-What information can you get from the plots and reports given by the assembler (if you get any)? 
+- What information can you get from the plots and reports given by the assembler (if you get any)? 
 
-
+Contig size and coverage might be the ones of most importance. The rest of the information is gathered in the evaluation step.
 
 - What intermediate steps generate informative output about the assembly? 
 
-
+Correction, Trimming and unitgging.
 
 - How many contigs do you expect? How many do you obtain? 
 
