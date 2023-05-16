@@ -2,10 +2,14 @@
 Before the reads are used to create an assembled genome, the quality of the reads have to be evaluated. The quality of the reads will be analysed from the raw data and after trimming to see if there is any segments that has questionable quality.
 
 ## Questions
-What is the structure of a FASTQ file?
+- What is the structure of a FASTQ file?
+
+The FASTQ file format consists of the DNA sequence together with a quality score of each nucleotide ranging from 0 to 40.
 
 - How is the quality of the data stored in the FASTQ files? How are paired reads
 identified?
+
+
 
  - How is the quality of your data? - What can generate the issues you observe in your data? Can these cause any
 problems during subsequent analyses?
