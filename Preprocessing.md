@@ -40,7 +40,7 @@ As the quality of the reads does not differ that much before and after trimming,
 
 It is good, however, there is not a significant difference from before trimming.
 
-- W_hat do the LEADING, TRAILING and SLIDINGWINDOW options do?_
+- _What do the LEADING, TRAILING and SLIDINGWINDOW options do?_
 
 **LEADING** Removes bases with low quality, from the 5' end. Here its set below quality 3
 
