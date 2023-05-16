@@ -78,3 +78,10 @@ This clearly visualizes that there is a significant amount of inversions and tra
 
 ![Spades](https://github.com/Petbys/Genomeanalysis/blob/main/act_spades_min_cutoff_2508.png)
 
+ How relevant is the output format that you choose?
+- How do the resulting hits vary when you change the minimum e-value?
+- How is the alignment score calculated?
+- How important is the number of threads when you blast against a database, or
+against a particular sequence?
+
+
