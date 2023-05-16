@@ -1,4 +1,4 @@
-# Determining reference genome
+# Determining the reference genome
 
 Utilizing a reference genome when assembling a denovo genome is beneficial. Since the E. Faecium is a well known species with plenty of assembled genomes publicly available it is possible to find a well annotated genome to reference. In this project this [genome ](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_009734005.1/) is a used as reference when assembling the genome of the E745 strain.
 
