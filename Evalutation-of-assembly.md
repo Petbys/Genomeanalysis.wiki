@@ -13,15 +13,109 @@ For all the assemblies, the visualization with quast showed that there were a lo
 
 ## Canu
 
-The Canu assembly resulted in 10 contigs of with the longest being 2 767 054 bp long. The long contig most likely corresponds to the bacterial chromosomes and the remaining ones, shorter than 50 000 bp, corresponds to the 8 plasmids present in the E745 strain.
+The Canu assembly resulted in 10 contigs of with the longest being 2,767,054 bp long. The long contig most likely corresponds to the bacterial chromosomes and the remaining ones, shorter than 50 000 bp, corresponds to the 8 plasmids present in the E745 strain.
 
-One of the contigs is misassembled. This contig is 2 767 054 long. Which means that there has been a duplication of the chormosome sequence.
+One of the contigs is misassembled. This contig is 2,767,054 long.
+
+### Quast report
+
+|                              |                               |
+|------------------------------|-------------------------------|
+| # contigs (>= 10000 bp)      | 10                            |
+| # contigs (>= 25000 bp)      | 5                             |
+| # contigs (>= 50000 bp)      | 2                             |
+| Total length (>= 0 bp)       | 3176687                       |
+| Total length (>= 50000 bp)   | 3100856                       |
+| # contigs                    | 3001846                       |
+| Largest contig               | 10                            |
+| Total length                 | 3176687                       |
+| Reference length             | 2919198                       |
+| GC (%)                       | 37.75                         |
+| Reference GC (%)             | 37.88                         |
+| N50                          | 2767054                       |
+| L50                          | 1                             |
+| # misassemblies              | 190                           |
+| # misassembled contigs       | 1                             |
+| Misassembled contigs length  | 2767054                       |
+| # local misassemblies        | 37                            |
+| # unaligned contigs          | 3+7                           |
+| Unaligned length             | 577951                        |
+| Genome fraction (%)          | 84.947                        |
 
 ## Spades
 
-The spade assembly resulted in 79 contigs.
+The spade assembly resulted in 79 contigs. All of the being significantly smaller than the canu assembly. The largest one is only
+
+### Quast report
+
+|                              |                               |
+|------------------------------|-------------------------------|
+| # contigs (>= 0 bp)          | 79                            |
+| # contigs (>= 1000 bp)       | 26                            |
+| # contigs (>= 5000 bp)       | 23                            |
+| # contigs (>= 10000 bp)      | 21                            |
+| # contigs (>= 25000 bp)      | 18                            |
+| # contigs (>= 50000 bp)      | 13                            |
+| Total length (>= 0 bp)       | 3119065                       |
+| Total length (>= 1000 bp)    | 3108806                       |
+| Total length (>= 5000 bp)    | 3100817                       |
+| Total length (>= 10000 bp)   | 3086190                       |
+| Total length (>= 25000 bp)   | 3044246                       |
+| Total length (>= 50000 bp)   | 2873328                       |
+| # contigs                    | 27                            |
+| Largest contig               | 550349                        |
+| Total length                 | 3109325                       |
+| Reference length             | 2919198                       |
+| GC (%)                       | 37.65                         |
+| Reference GC (%)             | 37.88                         |
+| N50                          | 278298                        |
+| L50                          | 4                             |
+| # misassemblies              | 176                           |
+| # misassembled contigs       | 14                            |
+| Misassembled contigs length  | 2715231                       |
+| # local misassemblies        | 36                            |
+| # unaligned contigs          | 6                             |
+| Unaligned length             | 17                            |
+| Genome fraction (%)          | 84.267                        |
+
+
 
 ## Canu + Pilon
+
+The polishing with pilon did not have a significant impact on the assembly. It
+### Quast report
+| Metric                     | Value    |
+|----------------------------|----------|
+| contigs (>= 0 bp)          | 10       |
+| contigs (>= 25000 bp)      | 5        |
+| contigs (>= 50000 bp)      | 2        |
+| Total length (>= 0 bp)     | 3177288  |
+| Total length (>= 25000 bp) | 3101434  |
+| Total length (>= 50000 bp) | 3002331  |
+| # contigs                  | 10       |
+| Largest contig             | 2767448  |
+| Total length               | 3177288  |
+| Reference length           | 2919198  |
+| GC (%)                     | 37.74    |
+| Reference GC (%)           | 37.88    |
+| N50                        | 2767448  |
+| NG50                       | 2767448  |
+| N75                        | 2767448  |
+| NG75                       | 2767448  |
+| L50                        | 1        |
+| L75                        | 1        |
+| # misassemblies            | 190      |
+| # misassembled contigs     | 1        |
+| Misassembled contigs length| 2767448  |
+| # local misassemblies      | 37       |
+| # scaffold gap ext. mis.   | 0        |
+| # scaffold gap loc. mis.   | 0        |
+| # unaligned mis. contigs   | 5        |
+| # unaligned contigs        | 3 + 7 part|
+| Unaligned length           | 578224   |
+| Genome fraction (%)        | 85.062   |
+| Duplication ratio          | 1.047    |
+| # mismatches per 100 kbp   | 391.64   |
 
 ## Questions
 
