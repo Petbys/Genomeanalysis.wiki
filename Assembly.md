@@ -21,6 +21,14 @@ contigs and unitigs are assembled DNA sequences, contigs are continuous stretche
 - What are the k-mers? What k-mer(s) should you use? What are the problems and
 benefits of choosing a small kmer? And a big k-mer?
 
+K-mers are contiguous subsequences of length k from the DNA sequence. The choice of k-mer size depends on the specific application and the characteristics of the sequence data. A smaller k-mer size (e.g., k=20) can reduce the chance of missing rare or low abundance sequences, increase the sensitivity of detection, and improve the accuracy of error correction. However, a small k-mer size can result in more false positives and increase the computational complexity of the analysis.
+
+On the other hand, a larger k-mer size (e.g., k=100) can reduce the number of false positives and increase the specificity of detection. It can also reduce the computational complexity of the analysis by reducing the number of k-mers that need to be considered. However, a larger k-mer size may miss rare or low abundance sequences, and it may result in less accurate error correction.
+
+Therefore, the choice of k-mer size should be carefully considered based on the specific application and the characteristics of the sequence data. 
+
+Canu 16-mer for correction, 22-mer for trimming and 22-mer for unitigging. Which all are of the smaller k-mer size.
+
 - Some assemblers can include a read-correction step before doing the assembly.
 What is this step doing? - How different do different assemblers perform for the same data? - Can you see any other letter apart from AGTC in your assembly? If so, what are
 those
